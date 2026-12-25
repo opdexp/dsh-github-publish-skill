@@ -1,0 +1,10 @@
+# Local release packages (published as GitHub Release assets, not committed)
+/dist/
+/out/
+/artifacts/
+*.zip
+
+# Logs and editor/OS noise
+*.log
+.DS_Store
+Thumbs.db
